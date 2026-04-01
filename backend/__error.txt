@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\NIBL\backend\test_insert.py", line 13, in test_insert
+    res = supabase.table("community_listings").insert(data).execute()
+  File "C:\Users\Kuljot Kaur\AppData\Local\Programs\Python\Python313\Lib\site-packages\postgrest\_sync\request_builder.py", line 53, in execute
+    raise APIError(dict(json_obj))
+postgrest.exceptions.APIError: {'message': "Could not find the 'expiry' column of 'community_listings' in the schema cache", 'code': 'PGRST204', 'hint': None, 'details': None}
